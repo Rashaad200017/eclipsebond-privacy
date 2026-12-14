@@ -102,6 +102,18 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
  html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important;transition-delay:0ms!important}
  .reveal{opacity:1;transform:none}.hero-inner,.hero h1{transform:none!important;will-change:auto}
 }
+.store-gallery{align-items:start}
+.store-shot{width:min(30%,210px);min-width:0;margin:0;position:relative}
+.store-shot:nth-child(2){margin-top:26px}
+.store-shot img{display:block;width:100%;height:auto;aspect-ratio:600/1304;border-radius:13px;border:1px solid rgba(214,195,245,.30);box-shadow:0 20px 38px rgba(0,0,0,.32);background:#12101c}
+.cosygne{background:#161411;color:#f4ebda;position:relative;overflow:hidden;padding:clamp(64px,8vw,100px) 0;border-top:1px solid #6f5c3c}
+.cosygne:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 78% 50%,#433521 0%,transparent 52%),linear-gradient(115deg,#161411,#211b14)}
+.cosygne .section-index,.cosygne .eyebrow{color:#ddc69f}
+.cosygne h2{font-family:var(--serif);font-size:clamp(3.3rem,7vw,6.1rem);line-height:.95;letter-spacing:-.05em;font-weight:400;margin:17px 0;color:#f3e3c7}
+.cosygne .tagline{font-family:var(--serif);font-size:clamp(1.3rem,2.5vw,2rem);margin:0 0 18px}
+.cosygne .description{color:#d9cbb7;max-width:35rem;font-size:.94rem;margin:0}
+.cosygne-mark{width:min(68%,290px);display:block;margin:0 auto;border-radius:22%;box-shadow:0 28px 80px #07060599;outline:1px solid #a68a5866}
+@media(max-width:760px){.cosygne .product-grid{gap:32px}.cosygne-mark{width:min(58%,220px)}.store-shot:nth-child(2){margin-top:16px}.store-shot img{border-radius:8px}}
 </style>
 </head>
 <body>
@@ -136,24 +148,35 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
   <div class="wrap product-grid">
    <div class="product-copy reveal">
     <div class="section-index">02</div>
-    <div class="eyebrow">Featured product</div>
+    <div class="eyebrow">Available on iPhone</div>
     <h2 id="product-title">EclipseBond</h2>
     <p class="tagline">Closer, across any distance.</p>
-    <p class="description">A relationship app designed to help couples feel close, no matter the distance. Shared memories, calendars, games, prompts, and everyday rituals—all in one place.</p>
-    <a class="product-link" href="https://testflight.apple.com/join/XyhAukU4" target="_blank" rel="noopener noreferrer">Discover EclipseBond <span aria-hidden="true">→</span></a>
+    <p class="description">A private space for couples to stay close. See how far apart you are, play games, find gifts and date ideas, and grow a crystal shaped by the time you spend together.</p>
+    <a class="product-link" href="https://apps.apple.com/us/app/eclipsebond/id6820394715" target="_blank" rel="noopener noreferrer">View on the App Store <span aria-hidden="true">→</span></a>
    </div>
-   <div class="phones reveal delay-1" aria-label="EclipseBond product screenshot placements">
-    <div class="phone"><div class="phone-screen"><img src="company/assets/IMG_0643.PNG" alt="EclipseBond home screen with eclipse countdown and relationship dashboard" loading="lazy" decoding="async"></div></div>
-    <div class="phone"><div class="phone-screen"><img src="company/assets/IMG_0645.PNG" alt="EclipseBond shared photo album with saved relationship memories" loading="lazy" decoding="async"></div></div>
-    <div class="phone"><div class="phone-screen"><img src="company/assets/IMG_0644.PNG" alt="EclipseBond Eclipse Crystal screen showing the glowing bond crystal" loading="lazy" decoding="async"></div></div>
+   <div class="phones store-gallery reveal delay-1" role="group" aria-label="EclipseBond App Store screenshots">
+    <figure class="store-shot"><img src="company/assets/eclipsebond-store-distance.webp" width="600" height="1304" alt="EclipseBond’s distance and countdown widgets" loading="lazy" decoding="async"></figure>
+    <figure class="store-shot"><img src="company/assets/eclipsebond-store-gifts.webp" width="600" height="1304" alt="Gift Ideas with curated products and a shipping destination filter" loading="lazy" decoding="async"></figure>
+    <figure class="store-shot"><img src="company/assets/eclipsebond-store-crystal.webp" width="600" height="1304" alt="Three distinct Eclipse Crystals shaped by each couple’s Light Balance" loading="lazy" decoding="async"></figure>
    </div>
   </div>
-  <p class="product-note wrap">Explore EclipseBond through real screenshots from our review build.</p>
+ </section>
+ <section class="cosygne" id="cosygne" aria-labelledby="cosygne-title">
+  <div class="wrap product-grid">
+   <div class="product-copy reveal">
+    <div class="section-index">03</div>
+    <div class="eyebrow">In production</div>
+    <h2 id="cosygne-title">CoSygne</h2>
+    <p class="tagline">Personal growth, guided by the sky.</p>
+    <p class="description">Choose something you want to work on. CoSygne pairs your birth chart with the current sky to offer a daily reading, a small practice, and a question to reflect on. Weekly check-ins help you notice what’s changing over time.</p>
+   </div>
+   <div class="reveal delay-1"><img class="cosygne-mark" src="company/assets/cosygne-mark.webp" width="480" height="480" alt="" loading="lazy" decoding="async"></div>
+  </div>
  </section>
  <section class="about" id="about">
   <div class="wrap">
    <div class="about-top">
-    <div class="reveal"><div class="section-index">03</div><div class="eyebrow" style="margin-top:28px;color:#827666">Our approach</div><h2>One company.<br>Many possibilities.</h2></div>
+    <div class="reveal"><div class="section-index">04</div><div class="eyebrow" style="margin-top:28px;color:#827666">Our approach</div><h2>One company.<br>Many possibilities.</h2></div>
     <p class="about-lede reveal delay-1">Venus Digital creates a growing portfolio of distinctive digital products, each free to develop its own identity, audience, and visual language.</p>
    </div>
    <div class="principles">
@@ -165,8 +188,8 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
  </section>
  <section class="contact" id="contact">
   <div class="wrap contact-grid">
-   <div class="reveal"><div class="section-index">04</div><div class="eyebrow">Get in touch</div><h2>Good ideas<br>start somewhere.</h2></div>
-   <div class="reveal delay-1"><p class="contact-copy">For company, product, or business inquiries, Venus Digital LLC welcomes you.</p><p class="contact-note"><a href="mailto:contact@venusdigitalllc.com">contact@venusdigitalllc.com</a><br>Venus Digital LLC · Independent digital product company</p></div>
+   <div class="reveal"><div class="section-index">05</div><div class="eyebrow">Get in touch</div><h2>Good ideas<br>start somewhere.</h2></div>
+   <div class="reveal delay-1"><p class="contact-copy">Need App Store screenshots, a landing page, or help preparing an app for launch? Tell us what you need and when.</p><p class="contact-note"><a href="mailto:contact@venusdigitalllc.com">contact@venusdigitalllc.com</a><br>Venus Digital LLC · Independent digital product company</p></div>
   </div>
  </section>
 </main>
