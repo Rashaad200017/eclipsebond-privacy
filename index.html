@@ -106,22 +106,18 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
 .store-shot{width:min(30%,210px);min-width:0;margin:0;position:relative}
 .store-shot:nth-child(2){margin-top:26px}
 .store-shot img{display:block;width:100%;height:auto;aspect-ratio:600/1304;border-radius:13px;border:1px solid rgba(214,195,245,.30);box-shadow:0 20px 38px rgba(0,0,0,.32);background:#12101c}
-.cosygne{background:#161411;color:#f4ebda;position:relative;overflow:hidden;padding:clamp(64px,8vw,100px) 0;border-top:1px solid #6f5c3c}
+.cosygne{background:#161411;color:#f4ebda;position:relative;overflow:hidden;padding:clamp(68px,9vw,118px) 0;border-top:1px solid #6f5c3c}
 .cosygne:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 78% 50%,#433521 0%,transparent 52%),linear-gradient(115deg,#161411,#211b14)}
 .cosygne .section-index,.cosygne .eyebrow{color:#ddc69f}
 .cosygne h2{font-family:var(--serif);font-size:clamp(3.3rem,7vw,6.1rem);line-height:.95;letter-spacing:-.05em;font-weight:400;margin:17px 0;color:#f3e3c7}
 .cosygne .tagline{font-family:var(--serif);font-size:clamp(1.3rem,2.5vw,2rem);margin:0 0 18px}
 .cosygne .description{color:#d9cbb7;max-width:35rem;font-size:.94rem;margin:0}
-.cosygne-layout{position:relative;z-index:1}
-.cosygne-intro{max-width:640px}
 .cosygne-heading{display:flex;align-items:center;gap:clamp(12px,2.2vw,24px);margin:16px 0 12px}
 .cosygne-heading h2{margin:0}
 .cosygne-mark{display:block;flex:none;width:clamp(42px,6vw,64px);height:auto;aspect-ratio:1 / 1;object-fit:contain;border-radius:22%;outline:1px solid #a68a5866}
-.cosygne-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.2vw,28px);margin-top:36px;max-width:1000px}
-.cosygne-gallery a{min-width:0;display:block;border-radius:12px;overflow:hidden;box-shadow:0 16px 35px #08070669;border:1px solid #a68a5855}
-.cosygne-gallery img{display:block;width:100%;height:auto}
-@media(max-width:760px){.cosygne-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px;max-width:510px}.store-shot:nth-child(2){margin-top:16px}.store-shot img{border-radius:8px}}
-@media(max-width:420px){.cosygne-gallery{gap:10px}.cosygne-gallery a{border-radius:8px}}
+.cosygne .store-shot a{display:block;border-radius:inherit}
+.cosygne .store-shot img{border-color:rgba(221,198,159,.32);background:#171310}
+@media(max-width:760px){.store-shot:nth-child(2){margin-top:16px}.store-shot img{border-radius:8px}}
 </style>
 </head>
 <body>
@@ -170,19 +166,18 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
   </div>
  </section>
  <section class="cosygne" id="cosygne" aria-labelledby="cosygne-title">
-  <div class="wrap cosygne-layout">
-   <div class="product-copy cosygne-intro reveal">
+  <div class="wrap product-grid">
+   <div class="product-copy reveal">
     <div class="section-index">03</div>
     <div class="eyebrow">In production</div>
     <div class="cosygne-heading"><img class="cosygne-mark" src="company/assets/cosygne-mark.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><h2 id="cosygne-title">CoSygne</h2></div>
     <p class="tagline">Personal growth, guided by the sky.</p>
     <p class="description">Choose something you want to work on. CoSygne pairs your birth chart with the current sky to offer a daily reading, a small practice, and a question to reflect on. Weekly check-ins help you notice what’s changing over time.</p>
    </div>
-   <div class="cosygne-gallery reveal delay-1" role="group" aria-label="CoSygne screenshots">
-    <a href="company/assets/cosygne-today.webp"><img src="company/assets/cosygne-today.webp" width="660" height="1434" alt="CoSygne’s Today screen with a daily reading and Daily Balance" loading="lazy" decoding="async"></a>
-    <a href="company/assets/cosygne-moon.webp"><img src="company/assets/cosygne-moon.webp" width="660" height="1434" alt="CoSygne’s Moon screen with an interactive lunar phase view" loading="lazy" decoding="async"></a>
-    <a href="company/assets/cosygne-birth-sky.webp"><img src="company/assets/cosygne-birth-sky.webp" width="660" height="1434" alt="CoSygne’s Birth Sky showing a personal birth chart" loading="lazy" decoding="async"></a>
-    <a href="company/assets/cosygne-widgets.webp"><img src="company/assets/cosygne-widgets.webp" width="660" height="1435" alt="CoSygne’s daily reading widgets on the iPhone Home Screen" loading="lazy" decoding="async"></a>
+   <div class="phones store-gallery reveal delay-1" role="group" aria-label="CoSygne screenshots">
+    <figure class="store-shot"><a href="company/assets/cosygne-today.webp"><img src="company/assets/cosygne-today.webp" width="660" height="1434" alt="CoSygne’s Today screen with a daily reading and Daily Balance" loading="lazy" decoding="async"></a></figure>
+    <figure class="store-shot"><a href="company/assets/cosygne-moon.webp"><img src="company/assets/cosygne-moon.webp" width="660" height="1434" alt="CoSygne’s Moon screen with an interactive lunar phase view" loading="lazy" decoding="async"></a></figure>
+    <figure class="store-shot"><a href="company/assets/cosygne-birth-sky.webp"><img src="company/assets/cosygne-birth-sky.webp" width="660" height="1434" alt="CoSygne’s Birth Sky showing a personal birth chart" loading="lazy" decoding="async"></a></figure>
    </div>
   </div>
  </section>
@@ -202,7 +197,7 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
  <section class="contact" id="contact">
   <div class="wrap contact-grid">
    <div class="reveal"><div class="section-index">05</div><div class="eyebrow">Get in touch</div><h2>Good ideas<br>start somewhere.</h2></div>
-   <div class="reveal delay-1"><p class="contact-copy">Need App Store screenshots, a landing page, or help preparing an app for launch? Tell us what you need and when.</p><p class="contact-note"><a href="mailto:contact@venusdigitalllc.com">contact@venusdigitalllc.com</a><br>Venus Digital LLC · Independent digital product company</p></div>
+   <div class="reveal delay-1"><p class="contact-copy">Have an app idea? We can design and build it from scratch. If you’re already building, we can help with App Store screenshots, a landing page, or getting your app ready to launch. Tell us what you need and when.</p><p class="contact-note"><a href="mailto:contact@venusdigitalllc.com">contact@venusdigitalllc.com</a><br>Venus Digital LLC · Independent digital product company</p></div>
   </div>
  </section>
 </main>
