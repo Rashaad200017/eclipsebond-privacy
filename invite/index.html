@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6820394715, app-clip-bundle-id=com.venusdigital.eclipsebond.PartnerInviteClip, app-clip-display=card">
+<meta property="og:title" content="An EclipseBond partner invite">
+<meta property="og:description" content="A private space for the two of you.">
+<meta property="og:image" content="https://venusdigitalllc.com/invite/preview.png">
+<title>Partner invite | EclipseBond</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#100c19;color:#fff8ed}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 20%,#30233e,#100c19 70%)}
+main{width:min(100%,440px);padding:clamp(26px,7vw,45px);border:1px solid #705865;border-radius:26px;background:#1d1727;text-align:center}
+.mark{font-size:58px;line-height:1;color:#f0d2a9}h1{font-size:clamp(26px,7vw,38px);letter-spacing:-.035em;margin:20px 0 12px}
+p{color:#d9cddd;line-height:1.57;font-size:1rem}.buttons{display:grid;gap:12px;margin:24px 0}
+a{display:block;padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:700;color:#211725;background:#ead0a9}a.secondary{border:1px solid #a792a6;background:transparent;color:#fff8ed}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}.small{font-size:.87rem}
+</style>
+</head>
+<body>
+<main>
+<div class="mark" aria-hidden="true">☾</div>
+<h1>You’re invited to EclipseBond</h1>
+<p>A private space for the two of you.</p>
+<div class="buttons">
+<a id="ios" href="https://apps.apple.com/us/app/eclipsebond/id6820394715" rel="noreferrer">Download for iPhone</a>
+<a id="android" class="secondary" href="https://play.google.com/store/apps/details?id=com.venusdigital.eclipsebond" rel="noreferrer">Download for Android</a>
+</div>
+<p id="help" class="small">After installing, open EclipseBond and sign in. If the invite isn’t waiting for you, paste the partner code from your text.</p>
+</main>
+<script>
+(() => {
+  const incoming = new URL(location.href);
+  const candidates = incoming.searchParams.getAll('token');
+  const token = candidates.length === 1 && /^[a-f0-9]{64}$/.test(candidates[0])
+    ? candidates[0] : null;
+  if (token) {
+    const play = new URL('https://play.google.com/store/apps/details');
+    play.searchParams.set('id', 'com.venusdigital.eclipsebond');
+    play.searchParams.set('referrer', 'eb_invite=' + token);
+    document.getElementById('android').href = play.href;
+  }
+  const ua = navigator.userAgent;
+  const isAndroid = /Android/i.test(ua);
+  const isAppleMobile = /iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isAndroid) {
+    const ios = document.getElementById('ios');
+    const android = document.getElementById('android');
+    android.parentNode.prepend(android);
+    android.classList.remove('secondary');
+    ios.classList.add('secondary');
+  } else if (isAppleMobile && token) {
+    document.getElementById('help').textContent =
+      'If you see the EclipseBond invite card, use it to save your invite before installing. Otherwise, paste the partner code from your text after signing in.';
+  }
+})();
+</script>
+</body>
+</html>
