@@ -118,6 +118,12 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
 .cosygne-mark{display:block;flex:none;width:clamp(42px,6vw,64px);height:auto;aspect-ratio:1 / 1;object-fit:contain;border-radius:22%;outline:1px solid #a68a5866}
 .cosygne .store-shot a{display:block;border-radius:inherit}
 .cosygne .store-shot img{border-color:rgba(221,198,159,.32);background:#171310}
+.cosygne .vsge-gallery-wrap{min-width:0;width:100%}
+.cosygne .vsge-gallery{display:flex;justify-content:flex-start;align-items:flex-start;gap:clamp(10px,1.5vw,18px);overflow-x:auto;padding:7px 4px 19px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#8d7651 #211c16;overscroll-behavior-inline:contain;max-width:100%;width:100%}
+.cosygne .vsge-gallery .store-shot{flex:0 0 clamp(150px,31%,216px);margin-top:0;scroll-snap-align:start;width:auto}
+.cosygne .vsge-gallery .store-shot img{aspect-ratio:660/1434;box-shadow:0 10px 26px #0005}
+.cosygne .vsge-gallery-hint{margin:0 4px 10px;color:#c7b49a;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;display:flex;justify-content:space-between}
+@media(max-width:760px){.cosygne .vsge-gallery .store-shot{flex-basis:43%;min-width:130px}.cosygne .vsge-gallery{width:100%}}
 @media(max-width:760px){.store-shot:nth-child(2){margin-top:16px}.store-shot img{border-radius:8px}}
 .request-cta{display:inline-flex;align-items:center;gap:18px;min-height:44px;margin:0 0 19px;padding:10px 18px;background:#f5f1e9;color:#24221f;border:1px solid #f5f1e9;border-radius:6px;font-size:.85rem;font-weight:650;text-decoration:none;transition:background .2s,color .2s}.request-cta:hover,.request-cta:focus-visible{background:transparent;color:#f5f1e9}.request-cta:focus-visible{outline:2px solid #c0b1d7;outline-offset:3px}
 </style>
@@ -177,12 +183,19 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
     <div class="eyebrow">In production</div>
     <div class="cosygne-heading"><img class="cosygne-mark" src="company/assets/cosygne-mark.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><h2 id="cosygne-title">VSGÉ</h2></div>
     <p class="tagline">Personal growth, guided by the sky.</p>
-    <p class="description">Choose something you want to work on. VSGÉ pairs your birth chart with the current sky to offer a daily reading, a small practice, and a question to reflect on. Weekly check-ins help you notice what’s changing over time.</p>
+    <p class="description">Choose something you want to work on. VSGÉ pairs your birth chart with the current sky to offer a daily reading, a small practice, and a question to reflect on. Set a timeframe for your goal, reflect on your progress, and celebrate each meaningful step.</p>
    </div>
-   <div class="phones store-gallery reveal delay-1" role="group" aria-label="VSGÉ screenshots">
-    <figure class="store-shot"><a href="company/assets/cosygne-today.webp"><img src="company/assets/cosygne-today.webp" width="660" height="1434" alt="VSGÉ’s Today screen with a daily reading and Daily Balance" loading="lazy" decoding="async"></a></figure>
-    <figure class="store-shot"><a href="company/assets/cosygne-moon.webp"><img src="company/assets/cosygne-moon.webp" width="660" height="1434" alt="VSGÉ’s Moon screen with an interactive lunar phase view" loading="lazy" decoding="async"></a></figure>
-    <figure class="store-shot"><a href="company/assets/cosygne-birth-sky.webp"><img src="company/assets/cosygne-birth-sky.webp" width="660" height="1434" alt="VSGÉ’s Birth Sky showing a personal birth chart" loading="lazy" decoding="async"></a></figure>
+   <div class="vsge-gallery-wrap reveal delay-1">
+    <p class="vsge-gallery-hint"><span>Explore VSGÉ</span><span>Scroll to see more →</span></p>
+    <div class="phones store-gallery vsge-gallery" role="region" aria-label="VSGÉ App Store screenshots" tabindex="0">
+     <figure class="store-shot"><a href="company/assets/vsge-store-01.webp"><img src="company/assets/vsge-store-01.webp" width="660" height="1434" alt="VSGÉ Today reading and personal growth goal" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/vsge-store-02.webp"><img src="company/assets/vsge-store-02.webp" width="660" height="1434" alt="Birth Portrait with a personal chart and portrait title" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/vsge-store-03.webp"><img src="company/assets/vsge-store-03.webp" width="660" height="1434" alt="Personal Goal Journey and check-in milestones" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/vsge-store-04.webp"><img src="company/assets/vsge-store-04.webp" width="660" height="1434" alt="Daily Balance with five reflective dimensions" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/vsge-store-05.webp"><img src="company/assets/vsge-store-05.webp" width="660" height="1434" alt="Interactive Moon phases and illumination" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/vsge-store-06.webp"><img src="company/assets/vsge-store-06.webp" width="660" height="1434" alt="Today’s Sky and planetary positions" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/vsge-store-07.webp"><img src="company/assets/vsge-store-07.webp" width="660" height="1434" alt="Private Field Notes and weekly reflections" loading="lazy" decoding="async"></a></figure>
+    </div>
    </div>
   </div>
  </section>
