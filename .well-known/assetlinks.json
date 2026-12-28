@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.venusdigital.eclipsebond",
+      "sha256_cert_fingerprints": [
+        "EC:DB:17:36:B3:50:81:62:4D:9B:E2:DF:73:65:A9:55:0B:77:6C:86:DD:B9:17:8C:8A:95:0A:7D:F0:81:C5:52"
+      ]
+    }
+  }
+]
