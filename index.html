@@ -124,6 +124,13 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
 .cosygne .vsge-gallery .store-shot img{aspect-ratio:660/1434;box-shadow:0 10px 26px #0005}
 .cosygne .vsge-gallery-hint{margin:0 4px 10px;color:#c7b49a;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;display:flex;justify-content:space-between}
 @media(max-width:760px){.cosygne .vsge-gallery .store-shot{flex-basis:43%;min-width:130px}.cosygne .vsge-gallery{width:100%}}
+ .eb-gallery-wrap{min-width:0;width:100%}
+.eb-gallery{display:flex;justify-content:flex-start;align-items:flex-start;gap:clamp(10px,1.5vw,18px);overflow-x:auto;padding:7px 4px 19px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#8b70b4 #1b1427;overscroll-behavior-inline:contain;max-width:100%;width:100%}
+.eb-gallery .store-shot{flex:0 0 clamp(150px,31%,216px);margin-top:0;scroll-snap-align:start;width:auto}
+.eb-gallery .store-shot img{aspect-ratio:660/1434;box-shadow:0 10px 26px #0005}
+.eb-gallery .store-shot a{display:block;border-radius:inherit}
+.eb-gallery-hint{margin:0 4px 10px;color:#d2bde9;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;display:flex;justify-content:space-between}
+@media(max-width:760px){.eb-gallery .store-shot{flex-basis:43%;min-width:130px}.eb-gallery{width:100%}}
 @media(max-width:760px){.store-shot:nth-child(2){margin-top:16px}.store-shot img{border-radius:8px}}
 .request-cta{display:inline-flex;align-items:center;gap:18px;min-height:44px;margin:0 0 19px;padding:10px 18px;background:#f5f1e9;color:#24221f;border:1px solid #f5f1e9;border-radius:6px;font-size:.85rem;font-weight:650;text-decoration:none;transition:background .2s,color .2s}.request-cta:hover,.request-cta:focus-visible{background:transparent;color:#f5f1e9}.request-cta:focus-visible{outline:2px solid #c0b1d7;outline-offset:3px}
 </style>
@@ -169,10 +176,19 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
     <a class="product-link" href="https://play.google.com/store/apps/details?id=com.venusdigital.eclipsebond" target="_blank" rel="noopener noreferrer">View on Google Play <span aria-hidden="true">→</span></a>
     </div>
    </div>
-   <div class="phones store-gallery reveal delay-1" role="group" aria-label="EclipseBond App Store screenshots">
-    <figure class="store-shot"><img src="company/assets/eclipsebond-store-distance.webp" width="600" height="1304" alt="EclipseBond’s distance and countdown widgets" loading="lazy" decoding="async"></figure>
-    <figure class="store-shot"><img src="company/assets/eclipsebond-store-gifts.webp" width="600" height="1304" alt="Gift Ideas with curated products and a shipping destination filter" loading="lazy" decoding="async"></figure>
-    <figure class="store-shot"><img src="company/assets/eclipsebond-store-crystal.webp" width="600" height="1304" alt="Three distinct Eclipse Crystals shaped by each couple’s Light Balance" loading="lazy" decoding="async"></figure>
+   <div class="eb-gallery-wrap reveal delay-1">
+    <p class="eb-gallery-hint"><span>Explore EclipseBond</span><span>Scroll to see more →</span></p>
+    <div class="phones store-gallery eb-gallery" role="region" aria-label="EclipseBond App Store screenshots" tabindex="0">
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-01.webp"><img src="company/assets/eclipsebond-12-store-01.webp" width="660" height="1434" alt="Total Eclipse shared premium for both partners" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-02.webp"><img src="company/assets/eclipsebond-12-store-02.webp" width="660" height="1434" alt="Distance and countdown widgets" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-03.webp"><img src="company/assets/eclipsebond-12-store-03.webp" width="660" height="1434" alt="Redesigned 3D Eclipse Crystal" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-04.webp"><img src="company/assets/eclipsebond-12-store-04.webp" width="660" height="1434" alt="Shared Album with filters and collections" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-05.webp"><img src="company/assets/eclipsebond-12-store-05.webp" width="660" height="1434" alt="EclipseBond Home screen" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-06.webp"><img src="company/assets/eclipsebond-12-store-06.webp" width="660" height="1434" alt="Conversation Sparks" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-07.webp"><img src="company/assets/eclipsebond-12-store-07.webp" width="660" height="1434" alt="Real-time couples games" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-08.webp"><img src="company/assets/eclipsebond-12-store-08.webp" width="660" height="1434" alt="Date Ideas" loading="lazy" decoding="async"></a></figure>
+     <figure class="store-shot"><a href="company/assets/eclipsebond-12-store-09.webp"><img src="company/assets/eclipsebond-12-store-09.webp" width="660" height="1434" alt="Gift Ideas" loading="lazy" decoding="async"></a></figure>
+    </div>
    </div>
   </div>
  </section>
