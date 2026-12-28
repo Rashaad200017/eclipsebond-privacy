@@ -53,6 +53,7 @@ a{color:inherit}
 .product h2{font-family:var(--serif);font-size:clamp(3.4rem,7vw,6.5rem);font-weight:400;letter-spacing:-.06em;line-height:.95;margin:15px 0 14px;color:#d6c3f5}
 .product .tagline{font-family:var(--serif);font-size:clamp(1.3rem,2.5vw,2rem);color:#e9e1f7;margin:0 0 22px}
 .product .description{font-size:.94rem;color:#c2bdcb;max-width:420px;margin:0 0 30px}
+.product-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .product-link{display:inline-flex;align-items:center;gap:12px;padding:11px 17px;border:1px solid #9d88c5;border-radius:999px;text-decoration:none;font-size:.82rem;transition:background .25s,color .25s}
 .product-link:hover{background:#e4d6ff;color:#17121f}
 .phones{display:flex;justify-content:center;align-items:center;gap:clamp(10px,2vw,24px);perspective:1200px;min-width:0}
@@ -153,11 +154,14 @@ footer{background:#0c0d14;color:#a9a3b0;border-top:1px solid rgba(255,255,255,.1
   <div class="wrap product-grid">
    <div class="product-copy reveal">
     <div class="section-index">02</div>
-    <div class="eyebrow">Available on iPhone</div>
+    <div class="eyebrow">Available on iOS and Android</div>
     <h2 id="product-title">EclipseBond</h2>
     <p class="tagline">Closer, across any distance.</p>
     <p class="description">A private space for couples to stay close. See how far apart you are, play games, find gifts and date ideas, and grow a crystal shaped by the time you spend together.</p>
+    <div class="product-links" role="group" aria-label="Download EclipseBond">
     <a class="product-link" href="https://apps.apple.com/us/app/eclipsebond/id6820394715" target="_blank" rel="noopener noreferrer">View on the App Store <span aria-hidden="true">→</span></a>
+    <a class="product-link" href="https://play.google.com/store/apps/details?id=com.venusdigital.eclipsebond" target="_blank" rel="noopener noreferrer">View on Google Play <span aria-hidden="true">→</span></a>
+    </div>
    </div>
    <div class="phones store-gallery reveal delay-1" role="group" aria-label="EclipseBond App Store screenshots">
     <figure class="store-shot"><img src="company/assets/eclipsebond-store-distance.webp" width="600" height="1304" alt="EclipseBond’s distance and countdown widgets" loading="lazy" decoding="async"></figure>
